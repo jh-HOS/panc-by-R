@@ -4,7 +4,7 @@
 
 This repository contains the historical R scripts developed for the molecular characterization of 26 newly established human pancreatic cancer cell lines. The project connects genomic variation, pathway enrichment, mutational signatures and experimental drug response to investigate inter-cell-line heterogeneity and generate hypotheses about treatment sensitivity.
 
-The work originated from Jae-Hyeon Kim's master's thesis in Tumor Biology, Seoul National University (August 2020). The figure descriptions below refer to the original thesis, not newly regenerated outputs. The seven extracted image assets are pending upload; captions and code mappings are provided here.
+The work originated from Jae-Hyeon Kim's master's thesis in Tumor Biology, Seoul National University (August 2020). The figures below are extracted from the original thesis, not newly regenerated outputs.
 
 ## Research design
 
@@ -69,9 +69,7 @@ The mutation tables are converted into gene-by-cell-line matrices and visualized
 
 **Relevant scripts:** `3-1 Oncoprint summarize multi.R`, `3-2. Oncoprint matrix. multi.R`, [`3-3. OncoPrint Alter_fun ver.R`](3-3.%20OncoPrint%20Alter_fun%20ver.R), and the single-pathway variants.
 
-<!-- Figure image pending upload: ![OncoPrint of pancreatic cancer genes](assets/figures/figure-03-oncoprint.png) -->
-
-> Original thesis figure: image asset pending upload.
+![OncoPrint of pancreatic cancer genes](assets/figures/figure-03-oncoprint.png)
 
 *Thesis Figure 3 (p. 27). Rows represent genes, columns represent cell lines, and marginal bars summarize alteration counts and prevalence. Groups include DNA repair, TGF-beta signaling, chromatin remodeling and ROBO/SLIT signaling. KRAS alterations were observed in 22 cell lines.*
 
@@ -81,9 +79,7 @@ Gene identifiers are mapped using `org.Hs.eg.db`, followed by `ReactomePA::enric
 
 **Relevant scripts:** `4-1. Reactom Pathway extracted gene simplipying.R`, `4-2. Reactom multi-pathway gene sorting.R`, [`4-3. Gene name transform and Reactome Analysis.R`](4-3.%20Gene%20name%20transform%20and%20Reactome%20Analysis.R).
 
-<!-- Figure image pending upload: ![Reactome enrichment dot plot](assets/figures/figure-04-reactome-enrichment.png) -->
-
-> Original thesis figure: image asset pending upload.
+![Reactome enrichment dot plot](assets/figures/figure-04-reactome-enrichment.png)
 
 *Thesis Figure 4 (p. 34). Dot size denotes gene count, the horizontal axis shows gene ratio, and color encodes adjusted p-value.*
 
@@ -105,9 +101,7 @@ Using `MutationalPatterns`, `BSgenome.Hsapiens.UCSC.hg19` and `NMF`, the scripts
 
 **Relevant scripts:** [`5. MutSignatrue.R`](5.%20MutSignatrue.R), `5. Signeture R.R`. The NMF rank exploration uses ranks 2–5, 10 runs and seed 123456; the separate extraction call is not explicitly seeded.
 
-<!-- Figure image pending upload: ![COSMIC signature contributions](assets/figures/figure-05-mutational-signatures.png) -->
-
-> Original thesis figure: image asset pending upload.
+![COSMIC signature contributions](assets/figures/figure-05-mutational-signatures.png)
 
 *Thesis Figure 5 (p. 37). Stacked bars represent absolute contributions of historical COSMIC signatures for each cell line. Signature 5 was the dominant reported pattern. These historical signature labels should not be silently substituted with current COSMIC definitions.*
 
@@ -117,9 +111,7 @@ Drug assay spreadsheets are processed using plate-specific layouts. The CTG calc
 
 **Relevant scripts:** `2-0.1 Drug result for library.R`, `2-0.1 Multi Drug result for library.R`, [`2-1. AUC calculator CTG.R`](2-1.%20AUC%20calculator%20CTG.R), `2-1. AUC calculator WST1.R`, `2-2 Drug Graph.R`, `2. Drug AUC graph_PJH.R`.
 
-<!-- Figure image pending upload: ![Drug response AUC heatmap](assets/figures/figure-06-drug-response-auc.png) -->
-
-> Original thesis figure: image asset pending upload.
+![Drug response AUC heatmap](assets/figures/figure-06-drug-response-auc.png)
 
 *Thesis Figure 6 (p. 42). Hierarchically clustered drug response heatmap across the 26 cell lines and 18 agents. Higher AUC denotes higher resistance according to the thesis.*
 
@@ -131,23 +123,17 @@ The following figures document complementary wet-lab work, rather than outputs o
 
 ### Cell-line establishment and quality control
 
-<!-- Figure image pending upload: ![Phase contrast microscopy](assets/figures/figure-01-cell-morphology.png) -->
-
-> Original thesis figure: image asset pending upload.
+![Phase contrast microscopy](assets/figures/figure-01-cell-morphology.png)
 
 *Thesis Figure 1 (p. 16). Phase-contrast microscopy of 26 established lines, with a 50 µm scale bar in SNU-5177. Reported doubling times ranged from 22.6 to 119.5 hours.*
 
-<!-- Figure image pending upload: ![Mycoplasma PCR](assets/figures/figure-02-mycoplasma-qc.png) -->
-
-> Original thesis figure: image asset pending upload.
+![Mycoplasma PCR](assets/figures/figure-02-mycoplasma-qc.png)
 
 *Thesis Figure 2 (p. 21). 16S-rRNA-based PCR with positive and negative controls; all 26 lines were reported free of mycoplasma contamination. STR authentication is separately documented in thesis Table 3.*
 
 ### Protein expression and signaling
 
-<!-- Figure image pending upload: ![Western blot of signaling proteins](assets/figures/figure-07-western-blot.png) -->
-
-> Original thesis figure: image asset pending upload.
+![Western blot of signaling proteins](assets/figures/figure-07-western-blot.png)
 
 *Thesis Figure 7 (p. 45). Protein expression and phosphorylation profiles include EGFR, HER2, ERK, AKT and mTOR, with beta-actin as loading control. The thesis relates these profiles to drug sensitivity and genotype.*
 
@@ -167,10 +153,10 @@ This is a historical research-code archive, not a packaged or tested workflow. S
 ## Publication and research attribution
 
 - Kim, Jae-Hyeon. *Establishment and Characterization of 26 Human Pancreatic Cancer Cell Lines: Pathway Approach and Mutation Analysis Related to Drug Reactivity*. Master's thesis, Seoul National University, August 2020 (cover date).
-- Maeng et al. (2025). *Comprehensive molecular analysis of 26 newly established human pancreatic ductal adenocarcinoma cell lines reveals two clusters with variating drug sensitivities*. Cancer Cell International. [DOI: 10.1186/s12935-025-03671-8](https://doi.org/10.1186/s12935-025-03671-8). Jae-Hyeon Kim is the second listed author; the published contribution statement credits Investigation and Data curation. The thesis and historical R repository are distinct from the software and formal-analysis contributions credited in the 2025 article.
+- Maeng et al. (2025). *Comprehensive molecular analysis of 26 newly established human pancreatic ductal adenocarcinoma cell lines*. Cancer Cell International. [DOI: 10.1186/s12935-025-03671-8](https://doi.org/10.1186/s12935-025-03671-8). Publication and author-role information retained from the previous repository README: co-author (Investigation, Data curation); cell-line establishment, WES and drug sensitivity data generation. Independent publication/CRediT verification was not performed for this revision.
 
 ## Figure attribution and reuse
 
-The seven planned image assets are from the 2020 thesis by Jae-Hyeon Kim, extracted from the PDF with page margins and surrounding captions removed; no scientific data were changed. Thesis license: [CC BY-NC-SA 2.0 Korea](https://creativecommons.org/licenses/by-nc-sa/2.0/kr/). This notice applies to the thesis figures, not automatically to the R source code. Commercial reuse or other uses beyond the license require appropriate permission. Confirm any additional institutional or third-party rights before redistribution.
+All seven images are from the 2020 thesis by Jae-Hyeon Kim, extracted from the PDF with page margins and surrounding captions removed; no scientific data were changed. Thesis license: [CC BY-NC-SA 2.0 Korea](https://creativecommons.org/licenses/by-nc-sa/2.0/kr/). This notice applies to the thesis figures, not automatically to the R source code. Commercial reuse or other uses beyond the license require appropriate permission. Confirm any additional institutional or third-party rights before redistribution.
 
 Figure numbering follows the captions in the thesis body (the list of figures reverses Figures 4 and 5). Original thesis pages: 16, 21, 27, 34, 37, 42, 45 (PDF pages 27, 32, 38, 45, 48, 53, 56).
